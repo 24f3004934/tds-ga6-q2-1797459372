@@ -1,0 +1,1 @@
+Automated data extraction script to fetch the interactive chart data, parse exact revenue values, and generate report.json.
